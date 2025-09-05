@@ -1,0 +1,23 @@
+# Arquivos de ambiente
+.env
+
+# Logs
+*.log
+logs/
+
+# Dependências
+/vendor/
+/node_modules/
+
+# Cache do IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-data/
